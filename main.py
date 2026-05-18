@@ -1,0 +1,1 @@
+print("Türkiye Enerji Analizi - Proje Başlangıcı")
